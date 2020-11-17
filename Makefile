@@ -14,6 +14,6 @@ dist:
 	gpg --detach-sign --use-agent archlinux32-keyring-$(V).tar.gz
 
 upload:
-	scp archlinux32-keyring-$(V).tar.gz archlinux32-keyring-$(V).tar.gz.sig sources.archlinux32.org:sources/
+	scp archlinux32-keyring-$(V).tar.gz archlinux32-keyring-$(V).tar.gz.sig sources.archlinux32.org:httpdocs/sources/
 
 .PHONY: install uninstall dist upload
