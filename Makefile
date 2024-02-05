@@ -1,5 +1,5 @@
 PREFIX = /usr/local
-V=$(shell git describe --exact-match)
+V=$(shell git describe)
 
 install:
 	install -dm755 $(DESTDIR)$(PREFIX)/share/pacman/keyrings/
